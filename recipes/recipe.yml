@@ -21,7 +21,7 @@ modules:
     repos:
       files:
         - https://packages.microsoft.com/yumrepos/vscode/config.repo
-        - https://terra.fyralabs.com/terra.repo
+        - https://repos.fyralabs.com/terra
       copr:
         - atim/starship
     group-install:
