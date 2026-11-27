@@ -1,7 +1,7 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 # image will be published to ghcr.io/<user>/<name>
-name: niri-os
+name: noctalia-os
 # description will be included in the image's metadata
 description: niri + noctalia atomic fedora image.
 
@@ -17,11 +17,14 @@ modules:
       - source: system
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
+      - source: etc/greetd/config.toml
+        destination: /etc/greetd/config.toml
+        
   - type: dnf
     repos:
       files:
         - https://packages.microsoft.com/yumrepos/vscode/config.repo
-        - https://repos.fyralabs.com/terra
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
       copr:
         - atim/starship
     group-install:
@@ -30,6 +33,9 @@ modules:
         - printing
     install:
       packages:
+        # terra
+        - terra-release
+
         # desktop stack
         - niri
         - noctalia
