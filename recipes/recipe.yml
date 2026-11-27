@@ -19,7 +19,7 @@ modules:
 
       - source: etc/greetd/config.toml
         destination: /etc/greetd/config.toml
-        
+
   - type: dnf
     repos:
       files:
@@ -33,7 +33,7 @@ modules:
         - printing
     install:
       packages:
-        # terra
+        # repos
         - terra-release
 
         # desktop stack
@@ -58,9 +58,11 @@ modules:
 
         # daemons, polkits, etc.
         - power-profiles-daemon
+        - xdg-desktop-portal
+        - xdg-desktop-portal-gnome
         - xdg-desktop-portal-gtk
         - xdg-desktop-portal-kde
-        - polkit-gnome
+        - polkit
         - NetworkManager
         - bluez
 
