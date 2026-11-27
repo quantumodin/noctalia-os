@@ -43,7 +43,6 @@ modules:
         - noctalia-greeter
         - wdisplays
         - brightnessctl
-        - wlsunset
         - xwayland-satellite
         - kanshi
         - qt6ct
@@ -72,6 +71,7 @@ modules:
 
         # shell/terminal
         - alacritty
+        - kitty
         - fish
         - starship
         - fastfetch
