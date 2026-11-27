@@ -45,8 +45,12 @@ modules:
         - brightnessctl
         - xwayland-satellite
         - kanshi
-        - qt6ct
         - dolphin
+
+        # themes
+        - qt6ct
+        - qt5ct
+        - adw-gtk3-theme
         - oxygen-icon-theme
 
         # audio stack
