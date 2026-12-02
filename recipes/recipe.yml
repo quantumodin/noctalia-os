@@ -86,6 +86,7 @@ modules:
         - distrobox
         - waydroid
         - steam-devices
+        - kde-partitionmanager
     remove:
       packages:
         - firefox
