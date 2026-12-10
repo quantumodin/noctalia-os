@@ -47,6 +47,7 @@ modules:
         - kanshi
         - dolphin
         - fuse
+        - kdialog
 
         # themes
         - qt6ct
