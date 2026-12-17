@@ -25,7 +25,6 @@ modules:
       files:
         - https://packages.microsoft.com/yumrepos/vscode/config.repo
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
-        - https://repo.protonvpn.com/fedora-44-stable/protonvpn-stable-release/protonvpn-stable-release-1.0.5-1.noarch.rpm
       copr:
         - atim/starship
     group-install:
@@ -91,6 +90,9 @@ modules:
         - waydroid
         - steam-devices
         - kde-partitionmanager
+
+        # Proton VNP
+        - https://repo.protonvpn.com/fedora-44-stable/protonvpn-stable-release/protonvpn-stable-release-1.0.5-1.noarch.rpm
         - proton-vpn-gnome-desktop
     remove:
       packages:
