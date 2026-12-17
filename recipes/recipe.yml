@@ -20,12 +20,6 @@ modules:
       - source: etc/greetd/config.toml
         destination: /etc/greetd/config.toml
 
-# Add repos by RPM
-  - type: dnf
-    install:
-      packages:
-        - https://github.com/yllada/vpn-manager/releases/download/v2.8.1/vpn-manager-2.8.1-1.x86_64.rpm
-
   - type: dnf
     repos:
       files:
@@ -75,8 +69,13 @@ modules:
         - xdg-desktop-portal-gtk
         - xdg-desktop-portal-kde
         - polkit
-        - NetworkManager
         - bluez
+        - NetworkManager
+        - NetworkManager-openvpn
+        - wireguard-tools
+        - NetworkManager-openconnect
+        - NetworkManager-strongswan
+        - nm-connection-editor
 
         # fonts
         - google-noto-fonts-all
@@ -96,7 +95,6 @@ modules:
         - waydroid
         - steam-devices
         - kde-partitionmanager
-        - vpn-manager
     remove:
       packages:
         - firefox
