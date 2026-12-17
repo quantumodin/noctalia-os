@@ -20,6 +20,12 @@ modules:
       - source: etc/greetd/config.toml
         destination: /etc/greetd/config.toml
 
+# Add repos by RPM
+  - type: dnf
+    install:
+      packages:
+        - https://repo.protonvpn.com/fedora-44-stable/protonvpn-stable-release/protonvpn-stable-release-1.0.5-1.noarch.rpm
+
   - type: dnf
     repos:
       files:
@@ -92,7 +98,6 @@ modules:
         - kde-partitionmanager
 
         # Proton VNP
-        - https://repo.protonvpn.com/fedora-44-stable/protonvpn-stable-release/protonvpn-stable-release-1.0.5-1.noarch.rpm
         - proton-vpn-gnome-desktop
     remove:
       packages:
