@@ -24,7 +24,7 @@ modules:
   - type: dnf
     install:
       packages:
-        - https://repo.protonvpn.com/fedora-44-stable/protonvpn-stable-release/protonvpn-stable-release-1.0.5-1.noarch.rpm
+        - https://github.com/yllada/vpn-manager/releases/download/v2.8.1/vpn-manager-2.8.1-1.x86_64.rpm
 
   - type: dnf
     repos:
@@ -96,9 +96,7 @@ modules:
         - waydroid
         - steam-devices
         - kde-partitionmanager
-
-        # Proton VNP
-        - proton-vpn-gnome-desktop
+        - vpn-manager
     remove:
       packages:
         - firefox
