@@ -77,6 +77,19 @@ modules:
         - NetworkManager-strongswan
         - nm-connection-editor
 
+        # file archive
+        - ark
+        - unzip
+        - zip
+        - 7zip
+        - unar
+        - cabextract
+        - tar
+        - gzip
+        - bzip2
+        - xz
+        - zstd
+
         # fonts
         - google-noto-fonts-all
         - google-noto-fonts-all-vf
@@ -115,7 +128,7 @@ modules:
           - io.github.DenysMb.Kontainer
           - com.valvesoftware.Steam
           - com.github.tchx84.Flatseal
-          - org.kde.ark
+          # - org.kde.ark
           - io.github.kolunmi.Bazaar
           
       - scope: user # Also add Flathub user repo, but no user packages
